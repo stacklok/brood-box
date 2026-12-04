@@ -17,7 +17,7 @@ require (
 	github.com/sergi/go-diff v1.4.5
 	github.com/spf13/cobra v1.10.2
 	github.com/stacklok/go-microvm v0.0.46
-	github.com/stacklok/toolhive v0.74.0
+	github.com/stacklok/toolhive v0.75.0
 	github.com/stacklok/toolhive-core v0.0.64
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
@@ -226,7 +226,7 @@ require (
 	github.com/spiffe/go-spiffe/v2 v2.10.0 // indirect
 	github.com/srwiley/oksvg v0.0.0-20221011165216-be6e8873101c // indirect
 	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
-	github.com/stacklok/toolhive-core/redisconn v0.0.62 // indirect
+	github.com/stacklok/toolhive-core/redisconn v0.0.64 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
 	github.com/tailscale/hujson v0.0.0-20261128205455-cb690bbf4833 // indirect
 	github.com/tetratelabs/wabin v0.0.0-20230304001439-f6f874872834 // indirect
