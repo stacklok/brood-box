@@ -835,6 +835,8 @@ github.com/stacklok/toolhive v0.74.0 h1:OhACXeHC1FXjH65OLfGQ0I+iWfloMtwcqYRAg2ZS
 github.com/stacklok/toolhive v0.74.0/go.mod h1:8l/y+tfT/VReKEvIQbN2TvLJGxfMmNNtIdFMLqTVbu4=
 github.com/stacklok/toolhive v0.75.0 h1:AJxanWUQTxX0oxetjASBFOBR7v/7iCy2O815GKwjSZA=
 github.com/stacklok/toolhive v0.75.0/go.mod h1:0iaiapbsPI7n7revceXMMJOYUX9deBQRyDUP2nX0R/k=
+github.com/stacklok/toolhive v0.76.0 h1:Plx/sEfCFnClojEzaMQBqJC23WAStA55anmTwkWRi70=
+github.com/stacklok/toolhive v0.76.0/go.mod h1:0iaiapbsPI7n7revceXMMJOYUX9deBQRyDUP2nX0R/k=
 github.com/stacklok/toolhive-core v0.0.47 h1:b2c32sFB28T6UnQ4MdXlMC4fOOluXTr1yP/JX/lRBqA=
 github.com/stacklok/toolhive-core v0.0.47/go.mod h1:KtjAC32my8OJZa7dpMfM/VOOgQ8wgQfGpKyijcOBFE8=
 github.com/stacklok/toolhive-core v0.0.51 h1:phZELopxbJJeozmtcTX65C/JOrGG18aDuQrdVcqwhuw=
