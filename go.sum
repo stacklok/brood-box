@@ -542,6 +542,8 @@ github.com/stacklok/go-microvm v0.0.46 h1:KUzlezFjf/KIHbLpFUcEz7dxOMmNlBt2TMlWn8
 github.com/stacklok/go-microvm v0.0.46/go.mod h1:Yunf9lpCHeLkO0qOJbIgKPszQ7hkbZ7Eb514JvuwEP0=
 github.com/stacklok/toolhive v0.78.1 h1:jlugCFoXF7vcVtj+gWCnXlrto7BqfpgAKSuFy5b8rGI=
 github.com/stacklok/toolhive v0.78.1/go.mod h1:rM2JipxUMe0TPHANeLHivmmPe2K47jxpq5tu1tj6ZlM=
+github.com/stacklok/toolhive v0.79.1 h1:4QMbbpljJmKl7yb1UbEO6dfu/BMtAxOi/OSELOprFrQ=
+github.com/stacklok/toolhive v0.79.1/go.mod h1:RWIJuI3UTcna3Tw479OCIBAewZQDRlJNfLL8cb+jZ3c=
 github.com/stacklok/toolhive-core v0.0.65 h1:aT8INRfSpzz6uA6nW1g6fy/oj2gJ+uhiTegz5BPSybQ=
 github.com/stacklok/toolhive-core v0.0.65/go.mod h1:Qp6UhodFK4qwBaUKnuUsElsXXxZb8Lk7vYTOUMe8Kj0=
 github.com/stacklok/toolhive-core/redisconn v0.0.65 h1:GHc1TZ2XYZnXJS1baq6LAzxR0nygZPiI1AfTZwwHPdg=
