@@ -17,7 +17,7 @@ require (
 	github.com/sergi/go-diff v1.4.5
 	github.com/spf13/cobra v1.10.2
 	github.com/stacklok/go-microvm v0.0.46
-	github.com/stacklok/toolhive v0.78.1
+	github.com/stacklok/toolhive v0.79.1
 	github.com/stacklok/toolhive-core v0.0.65
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
