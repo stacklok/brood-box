@@ -3,5 +3,14 @@
   "extends": [
     "config:recommended",
     "customManagers:dockerfileVersions"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "github.com/stacklok/toolhive",
+        "github.com/stacklok/toolhive-core"
+      ],
+      "groupName": "toolhive"
+    }
   ]
 }
