@@ -674,6 +674,8 @@ github.com/stacklok/toolhive-core v0.0.66 h1:bceYQmwp28e9Crxp87YTng8fYHTMFqgDQqd
 github.com/stacklok/toolhive-core v0.0.66/go.mod h1:oxfuxELLQ6+Z9EUk/Qp+KKvKggJmqR5psXBfOpNR4PQ=
 github.com/stacklok/toolhive-core v0.0.67 h1:zbfdHKMbEM0YJxY1g/fO4f/y1oKF5qcbzaMePOWJn/U=
 github.com/stacklok/toolhive-core v0.0.67/go.mod h1:mZVsB+aH/ukkhjvhxQ5gouJqunsiKTxlBvXzdDTq7RA=
+github.com/stacklok/toolhive-core v0.0.68 h1:f9Jm/g0XuR7Yu02K3xwIK3J0reZIqOH0TRWc6GTE8oU=
+github.com/stacklok/toolhive-core v0.0.68/go.mod h1:mZVsB+aH/ukkhjvhxQ5gouJqunsiKTxlBvXzdDTq7RA=
 github.com/stacklok/toolhive-core/redisconn v0.0.65 h1:GHc1TZ2XYZnXJS1baq6LAzxR0nygZPiI1AfTZwwHPdg=
 github.com/stacklok/toolhive-core/redisconn v0.0.65/go.mod h1:HGcr8rCS3a8O4VCnFuWbQOQws5Iq9JEGOkU/H7TRpC0=
 github.com/stacklok/toolhive-core/redisconn v0.0.66 h1:DSh79IPXpfBIM8VDH/JkosjmMrmTVJcPKTYiEPT+DAc=

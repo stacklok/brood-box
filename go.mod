@@ -18,7 +18,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/stacklok/go-microvm v0.0.46
 	github.com/stacklok/toolhive v0.81.0
-	github.com/stacklok/toolhive-core v0.0.67
+	github.com/stacklok/toolhive-core v0.0.68
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.48.0
