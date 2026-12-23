@@ -9,7 +9,7 @@ require (
 	charm.land/glamour/v2 v2.1.0
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/adrg/xdg v0.5.3
-	github.com/cedar-policy/cedar-go v1.9.4
+	github.com/cedar-policy/cedar-go v1.9.5
 	github.com/gofrs/flock v0.13.2
 	github.com/google/go-containerregistry v0.22.1
 	github.com/pelletier/go-toml/v2 v2.4.3
